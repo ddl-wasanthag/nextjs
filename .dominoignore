@@ -1,0 +1,15 @@
+# Dependencies - installed at runtime by app.sh, not needed in project storage
+node_modules/
+
+# Next.js build output - generated at runtime by app.sh
+.next/
+
+# Domino system directories
+.Trash-12574/
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+
+# Misc
+*.log
+npm-debug.log*

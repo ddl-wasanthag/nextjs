@@ -1,0 +1,20 @@
+# Sensitive / local
+.claude/
+*.zip
+
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+
+# OS
+.DS_Store
+.Trash-12574/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+npm-debug.log*
